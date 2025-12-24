@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>RNAVAV | Panel Maestro</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="top">
+    <div class="brand">
+      <h1>RNAVAV – Sistema Maestro</h1>
+      <p>Panel base conectado a la API</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="card">
+      <div class="cardHead">
+        <h2>Módulos registrados</h2>
+        <div class="actions">
+          <button id="btnReload" class="btn">Cargar módulos</button>
+        </div>
+      </div>
+
+      <div class="split">
+        <div class="panel">
+          <h3>Nuevo módulo</h3>
+          <form id="formCreate" class="form">
+            <label>Título</label>
+            <input id="title" type="text" placeholder="Ej: Módulo 02 - Ventas" required />
+
+            <label>Descripción</label>
+            <textarea id="description" rows="4" placeholder="Describe el objetivo del módulo..."></textarea>
+
+            <button class="btn btnPrimary" type="submit">Guardar módulo</button>
+          </form>
+
+          <div class="hint">
+            Tip: Puedes crear, editar o eliminar desde aquí. Ya no necesitas tocar JSON manualmente.
+          </div>
+        </div>
+
+        <div class="panel">
+          <h3>Lista</h3>
+          <div id="status" class="status">Esperando datos...</div>
+          <div class="tableWrap">
+            <table class="table">
+              <thead>
+                <tr>
+                  <th>ID</th>
+                  <th>Título</th>
+                  <th>Descripción</th>
+                  <th>Creado</th>
+                  <th>Acciones</th>
+                </tr>
+              </thead>
+              <tbody id="tbody">
+                <tr><td colspan="5" class="muted">Sin datos todavía.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <div id="modal" class="modal hidden">
+    <div class="modalBox">
+      <h3>Editar módulo</h3>
+
+      <label>Título</label>
+      <input id="editTitle" type="text"/>
+
+      <label>Descripción</label>
+      <textarea id="editDescription" rows="5"></textarea>
+
+      <div class="modalBtns">
+        <button id="btnCancel" class="btn">Cancelar</button>
+        <button id="btnSave" class="btn btnPrimary">Guardar cambios</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

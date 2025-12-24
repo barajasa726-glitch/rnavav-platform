@@ -1,0 +1,9 @@
+[
+  {
+    "id": 1,
+    "title": "Módulo 01 - Sistema Base RNAVAV",
+    "description": "Este modulo valida el flujo completo: alta, guardado y lectura desde API.",
+    "createdAt": "2025-12-12T06:48:06.831Z",
+    "updatedAt": "2025-12-16T16:27:24.986Z"
+  }
+]

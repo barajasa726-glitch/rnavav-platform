@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>RNAVAV Panel — Login</title>
+  <link rel="stylesheet" href="app.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <div class="topbar">
+        <div>
+          <h2>RNAVAV Panel</h2>
+          <small class="muted">Acceso administrativo</small>
+        </div>
+      </div>
+
+      <div class="row">
+        <input id="email" type="email" placeholder="email" style="flex:1" />
+        <input id="password" type="password" placeholder="password" style="flex:1" />
+      </div>
+
+      <div class="row" style="margin-top:12px;">
+        <button id="btnLogin">Iniciar sesión</button>
+        <button class="secondary" id="btnGoRegister">Crear usuario (register)</button>
+      </div>
+
+      <pre id="out" style="margin-top:14px; white-space:pre-wrap;"></pre>
+    </div>
+  </div>
+
+  <script src="auth.js"></script>
+</body>
+</html>

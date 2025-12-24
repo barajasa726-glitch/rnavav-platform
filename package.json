@@ -1,0 +1,14 @@
+﻿{
+  "name": "rnavav-pro",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "concurrently -n API,WEB,JOBS -c green,cyan,magenta \"npm --prefix apps/api run dev\" \"npm --prefix apps/web run dev\" \"npm --prefix apps/api run jobs\"",
+    "dev:api": "npm --prefix apps/api run dev",
+    "dev:web": "npm --prefix apps/web run dev",
+    "jobs": "npm --prefix apps/api run jobs"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  }
+}
